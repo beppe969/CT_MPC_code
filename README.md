@@ -6,7 +6,7 @@ Code and results for the numerical study (Section VIII) of
 
 The package reproduces every number, table and figure of Section VIII: the double integrator (Fig. 1, Table II, Fig. 2, the mission and indirect-feedback comparisons) and the chain of three masses (Table III, the risk checks, the mission comparison and the timings). It contains the code, the results of the runs reported in the paper, and a checker that compares every number printed in the paper with the result files.
 
-This repository previously held the code for the original submission. That code is kept unchanged in [`original_submission/`](original_submission/) and at the git tag `original-submission`.
+This repository previously held the code for the original submission. That code is kept unchanged in [`original_submission/`](original_submission/) and in commit [`3920b83`](https://github.com/beppe969/CT_MPC_code/tree/3920b835bb397f59cdf3c90aa5ca9b2ff8cfb8b2).
 
 ## Quick start
 
