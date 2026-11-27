@@ -1,0 +1,19 @@
+name: verify
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Checksums of recorded results and code
+        run: python reproduce.py check
+      - name: Numbers of Section VIII against the recorded results
+        run: python reproduce.py verify --quiet
+      - name: Figures from the recorded results
+        run: python tools/make_figures.py --dest /tmp/figs
+      - name: Short rerun of the first double-integrator script
+        run: python reproduce.py run --part double --only study.py && python reproduce.py compare --only-existing

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+type: software
+title: "Reproducibility package for Collective Tube MPC With Distribution-Free Joint Safety Certificates"
+authors:
+  - family-names: Calafiore
+    given-names: Giuseppe C.
+    affiliation: "Politecnico di Torino"
+    email: giuseppe.calafiore@polito.it
+version: 2.0.0
+date-released: 2026-11-27
+license: GPL-3.0
+repository-code: "https://github.com/beppe969/CT_MPC_code"
+keywords:
+  - model predictive control
+  - tube MPC
+  - conformal prediction
+  - chance constraints
+  - reproducible research
+preferred-citation:
+  type: article
+  title: "Collective Tube MPC With Distribution-Free Joint Safety Certificates"
+  authors:
+    - family-names: Calafiore
+      given-names: Giuseppe C.
+  journal: "IEEE Transactions on Automatic Control"
+  notes: "Revised manuscript TAC 26-1348, under review."

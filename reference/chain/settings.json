@@ -1,0 +1,23 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "highs": "1.8.0",
+  "processor": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "horizon": 40,
+  "mission_updates": 20,
+  "indirect_score_length": 59,
+  "tuning": 800,
+  "calibration": 2500,
+  "testing": 5000,
+  "rollouts": 40,
+  "calibration_confidence": 0.95,
+  "pac_risk": 0.04705966641899951,
+  "pac_rank": 2400,
+  "marginal_rank": 2376,
+  "cost_lyapunov_residual": 3.795574965437254e-15,
+  "contraction_factor": 0.8591393665834797,
+  "tuning_seed_base": 82640,
+  "final_independent_seed_base": 971486,
+  "offline_repetitions": 5
+}

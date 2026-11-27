@@ -1,0 +1,27 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "solver": "HiGHS via scipy.optimize.linprog, one thread",
+  "calibration": 2500,
+  "tuning": 2500,
+  "horizon": 15,
+  "mission_steps": 35,
+  "rollouts": 80,
+  "test": 80000,
+  "mission_test": 20000,
+  "confidence": 0.95,
+  "discard": 100,
+  "pac": 0.04705966641899951,
+  "marginal_rank": 2376,
+  "rho": [
+    0.0,
+    0.3,
+    0.6,
+    0.85,
+    0.95
+  ],
+  "online_seed0": 9000
+}

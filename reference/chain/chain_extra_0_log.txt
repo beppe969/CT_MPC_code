@@ -1,0 +1,12 @@
+gauge done 759 8932
+rho 0.0: q_raw 4.2938 q_pre(box) 2.6167 q_conv 2.8393 candidates 759 LPs 759 time 120.9s
+pre M 71.515 slack 0.6064 ok True esc 176
+convex_raw M 72.141 slack 1.1522 ok True esc 19
+convex_pre M 47.704 slack 1.3716 ok True esc 186
+modular_fair_convex M 94.072 slack 0.2399 ok True esc 62
+modular_fair_box M 95.059 slack 0.2109 ok True esc 62
+grid pre 1993
+grid convex_raw 1869
+grid convex_pre 2000
+grid modular_fair_convex 1898
+grid modular_fair_box 1898

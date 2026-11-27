@@ -1,0 +1,11 @@
+rho,a,b,a_only,b_only,both,n
+0.0,pre,post,1992,0,0,2999
+0.0,pre,indirect,40,17,1952,2999
+0.0,pre,bonferroni_convex,373,0,1619,2999
+0.0,pre,convex_raw,124,0,1867,2998
+0.0,pre,fit,1,6,1991,2999
+0.85,pre,post,101,0,1898,2996
+0.85,pre,indirect,73,6,1930,3000
+0.85,pre,bonferroni_convex,436,0,1566,2999
+0.85,pre,convex_raw,60,0,1943,3000
+0.85,pre,fit,15,1,1988,3000
